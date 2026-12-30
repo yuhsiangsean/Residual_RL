@@ -1,0 +1,1 @@
+{"exp": "train", "mode": "residual", "model": null, "episodes": 5, "steps": 50000, "seed": 0, "rot": 0.0, "mu": 0.05, "sigma": 0.05, "lam": 0.2, "res_scale": 0.3, "actor_lr": 0.0001, "expl_noise": 0.1, "burn_in": 0, "eval_every": 0, "n": 20, "out": "results_insert/scaled", "curve": [], "final_success": 0.75, "final_return": -1.0623774584823118, "final_tilt": 0.04428506191427075}

@@ -1,0 +1,10 @@
+# Python 3.10 (tested on Linux, CPU only)
+# mujoco must stay < 3.12: newer versions break gymnasium-robotics 1.4.2
+# (AssertionError in gymnasium_robotics/utils/mujoco_utils.py, set/get_joint_qpos)
+gymnasium==1.4.0
+gymnasium-robotics==1.4.2
+mujoco==3.11.0
+stable-baselines3==2.9.2
+torch==2.14.1
+numpy==2.2.6
+matplotlib==3.10.9

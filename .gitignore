@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Runs you make yourself (re-create with the commands in README.md)
+results_insert/smoke/
+results_insert/**/logs/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+.~lock.*#
